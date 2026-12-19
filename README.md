@@ -31,7 +31,7 @@ physical modifications: its real masses, joint limits and motor torque limits. I
 
 <img src="docs/demo/05_g1_top.gif" width="600" alt="Carving, top view: a thin S line">
 
-<img src="docs/demo/05_g1_training.gif" width="600" alt="Isaac Sim: 64 riders in parallel, as in training">
+<!-- <img src="docs/demo/05_g1_training.gif" width="600" alt="Isaac Sim: 64 riders in parallel, as in training"> -->
 
 </div>
 
